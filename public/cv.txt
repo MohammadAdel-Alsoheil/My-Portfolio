@@ -1,0 +1,53 @@
+Mohammad Adel El Sehayl 
+Mohammad Adel Alsoheil     LeetCode GitHub Bath , United Kingdom +44 7553 008536    adel.alsoheil@gmail.com 
+EDUCATION  
+❖ University of Bath (UoB) CMA CGM Excellence Fund Scholar – Bath, United Kingdom                                     2025 - present 
+ Course: Postgraduate (MSc) degree of Computer Science  
+❖ Lebanese American University (LAU)  USAID scholar – Beirut, Lebanon                                                                     2022 - 2025 
+Major: Bachelor’s in Computer Sciences | Minor: Mathematics  
+     Key courses: Algorithms and Data structures, Parallel Progg/Multic.&Cluster, Cryptography& Data Security, Abstract Algebra 
+     GPA: 3.76/4 | MGPA: 3.88/4 (Honors Program Alumni) 
+SKILLS 
+Linguistic Skills:  
+▪ Arabic “Native”  |  English “Fluent”  
+Computer Skills:   
+▪ Java, Python, C++, C , Golang, Git ,Bash, SQL (MySQL Workbench), HTML, CSS, JavaScript, MongoDB, GraphQL 
+▪ Spring Boot, Redis, Django, React , Nmap, BurpSuite, MS-Office (Word, Excel, PPT, etc.), Microservices 
+▪ Linux, Windows, Cloud Computing (Development)  
+Workshops: 
+▪ Attended different workshops organized by LAU and USAID on topics such as Team Building, Cybersecurity…  
+           
+CERTIFICATIONS 
+Microsoft Azure Developer Associate AZ-204                  August 2024 
+Harvard CS50 web development certification         May-2024 
+Spring Boot 3, Spring 6 & Hibernate for Beginners                   July-2025 
+Fundamentals of Accelerated Computing with CUDA C/C++           November-2024 
+Certificates (Learn C++, Learn Java, Learn Python 3, Learn sorting algorithms with python) on Codecademy           
+Phoenicia University Model United Nations Diplomacy Award                                   May 2021  May 2021                                                                                                                                                            ميدالية ذهبية قي مباراة العلوم السنوي
+ة
+PROFESSIONAL EXPERIENCE 
+❖ Noema Consulting – Software Engineering (Remote-Internship)                                    June-September 2024 
+➢ Backend Developer , Built and deployed microservices with  Azure and SpringBoot related to fintech sector.  
+❖ Tecfrac/ Whish Money – Software Developer (Full Time)                             July-September 2025 
+➢ Wrote Integration Tests / Dockerized Backend/ Migrated an HTTP library/ developed features for the project 
+❖ YouTube – Uploading Videos on Computer Science concepts such as DSA                                           June 2024 – Present 
+➢ Explained: Sorting Algorithms/ DNS poisoning attack/ Backtracking 
+❖ Tutor (Volunteering)  
+➢ Teaching University students (Linear Algebra | Discrete Math | Programming (java, python) | AI).                           2022 – 2025 
+➢ Teaching 2nd grade children English and Math                  2022 – 2023 
+PROJECTS 
+▪ Implemented ASCON Lightweight Encryption with Golang (link)                January-2026 
+▪ Sudoku Solver with PnP and Heuristic Backtracking (link)                          October-2025 
+▪ Securing Interplanetary File System with  AES-256 (Journal publication)               March – May -2025 
+▪ Football Club Management System (FCMS) (link)                                                                                         January-April-2024 
+▪ Parallelizing Advanced Encryption Standards (link)             November-2024  
+▪ Web Deployment with AWS ECS, ALB, API Gateway…                 April - 2025  
+▪ Securing IoT using Blockchain research (link)           November-2024  
+▪ Online Voting System (link)             November-2024 
+▪ E-commerce website  (link)                                                 June-2023 
+▪ Space Company Database  (link)                         November-2023 
+Community Service 
+Community Service Project with USAID & Sesobel                August - 2024 
+▪ Organized fun and engaging activities for people with Cognitive Disabilities     
+Lebanese Civil Defense – Ras Beirut , Lebanon                                                                                                                         2022 – 2023  
+▪ Learned about firefighting techniques. 
